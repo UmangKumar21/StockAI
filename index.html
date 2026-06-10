@@ -11,6 +11,9 @@
       <meta property="og:description" content="Think Smart. Trade Smarter.">
       <meta property="og:image" content="preview.png">
       <title>StockAI – Think Smart. Trade Smarter.</title>
+      <link rel="icon" type="image/png" sizes="32x32" href="app-icon-512.png">
+      <link rel="icon" type="image/png" sizes="16x16" href="app-icon-512.png">
+      <link rel="apple-touch-icon" href="app-icon-512.png">
       <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> -->
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
       <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-solid-900.woff2"
@@ -19,6 +22,15 @@
       <link
          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@400;600;700;800&display=swap"
          rel="stylesheet">
+      <!-- Google tag (gtag.js) -->
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-V84MXDQ37X"></script>
+      <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-V84MXDQ37X');
+      </script>
    </head>
    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
    <body>
@@ -99,7 +111,7 @@
                         <input type="text" placeholder="Search company name (e.g., Reliance, HDFC Bank…)">
                      </div>
                   </div>
-                  <a href="#" class="btn-primary"
+                  <a href="#waitlist-section" class="btn-primary"
                      aria-label="Start Analysis">Start
                   Analysis <i class="fa-solid fa-paper-plane"></i></a>
                </div>
@@ -123,7 +135,7 @@
                   </div>
                   <div class="stock-badge">+0.24%</div>
                </div>
-               <div class="stock-range">52W Range ₹1,234.70 – ₹781.70</div>
+               <div class="stock-range">52W Range ₹781.70 – ₹1,234.70</div>
                <div class="chart-area">
                   <svg viewBox="0 0 400 90" preserveAspectRatio="none">
                      <defs>
@@ -168,39 +180,94 @@
          </div>
          </section>
          <!-- =========================
-         EARLY ACCESS WAITLIST
+            EARLY ACCESS WAITLIST
          ========================= -->
-         <div class="waitlist-section">
-            <div class="waitlist-glow"></div>
+         <div class="waitlist-section" id="waitlist-section">
+            <div class="waitlist-bg-circle"></div>
+            <div class="waitlist-bg-circle circle-2"></div>
             <div class="waitlist-card">
-               <div class="hero-badge">
+               <div class="launch-rocket">
+               🚀
+               </div>
+               <div class="launch-confetti">
+                  <span class="confetti c1"></span>
+                  <span class="confetti c2"></span>
+                  <span class="confetti c3"></span>
+                  <span class="confetti c4"></span>
+                  <span class="confetti c5"></span>
+                  <span class="confetti c6"></span>
+                  <span class="confetti c7"></span>
+                  <span class="confetti c8"></span>
+                  <span class="confetti c9"></span>
+                  <span class="confetti c10"></span>
+               </div>
+               <div class="waitlist-badge">
                   <i class="fa-solid fa-rocket"></i>
-                  Launching Soon
+                  Early Access Launch • Q3 2026
                </div>
                <h2>
-                  Get Early Access to
-                  <span>StockAI</span>
+                  Join the Future of
+                  <span>AI Investing</span>
                </h2>
                <p>
                   Be among the first investors to experience AI-powered stock screening,
-                  portfolio intelligence, watchlists, and smart investing insights.
+                  portfolio intelligence, watchlists, smart signals, and next-generation investing tools.
                </p>
-               <div class="waitlist-counter">
-                  🚀 Join early investors waiting for launch
+               <!-- Stats -->
+               <div class="waitlist-stats">
+                  <div>
+                  <strong>5000+</strong>
+                  <span>Stocks</span>
+                  </div>
+                  <div>
+                  <strong>AI</strong>
+                  <span>Powered</span>
+                  </div>
+                  <div>
+                  <strong>2026</strong>
+                  <span>Launch</span>
+                  </div>
                </div>
+               <!-- Social Proof -->
+               <div class="waitlist-users">
+                  <div class="user">RK</div>
+                  <div class="user">AP</div>
+                  <div class="user">VS</div>
+                  <div class="user">+100</div>
+               </div>
+               <div class="waitlist-counter">
+                  🔥 Join investors already waiting for launch
+               </div>
+               <!-- Form -->
                <form class="waitlist-form" id="waitlistForm">
-                  <input type="email" id="waitlistEmail" placeholder="Enter your email address" required aria-label="Email Address">
-                  <button type="submit" aria-label="Notify Me" class="btn-primary" id="notifyBtn">
-                     Notify Me
-                     <i class="fa-solid fa-paper-plane"></i>
+                  <input type="email" id="waitlistEmail" placeholder="Enter your email address" required>
+                  <button type="submit" class="btn-primary" id="notifyBtn">
+                  Notify Me
+                  <i class="fa-solid fa-paper-plane"></i>
                   </button>
                </form>
                <div id="successMsg" class="waitlist-success"></div>
+               <!-- Benefits -->
+               <div class="waitlist-benefits">
+                  <span>
+                  <i class="fa-solid fa-circle-check"></i>
+                  Early Access
+                  </span>
+                  <span>
+                  <i class="fa-solid fa-circle-check"></i>
+                  Free Premium Trial
+                  </span>
+                  <span>
+                  <i class="fa-solid fa-circle-check"></i>
+                  AI Portfolio Tools
+                  </span>
+               </div>
                <div class="waitlist-note">
-                  No spam. Only product launch updates.
+                  No spam. Only launch updates.
                </div>
             </div>
-         </div>
+            </div>
+
       <!-- TICKER -->
       <div class="ticker-wrap">
          <div class="ticker-inner" id="ticker">
@@ -383,7 +450,7 @@
                <!-- <span style="font-size:50px;background: linear-gradient(90deg, #6c47ff, #22c55e); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">✦</span> -->
                <span class="ai-star">✦</span>
                <input type="text" placeholder="Ask your stock screener: Show undervalued tech stocks with high growth.">
-               <a class="btn-primary" href="#"
+               <a class="btn-primary" href="#waitlist-section"
                   style="white-space:nowrap;" aria-label="Search Stocks">Search</a>
             </div>
             <div class="screener-chips">
@@ -667,7 +734,7 @@
                   AI signals, holdings overview, and sector allocation.
                </p>
             </div>
-            <a href="#" class="btn-primary"
+            <a href="#waitlist-section" class="btn-primary"
                aria-label="Open Portfolio">
             Open Portfolio
             </a>
@@ -858,7 +925,7 @@
                      AI Risk & Sector Insights
                   </div>
                </div>
-               <a class="premium-btn" href="#" 
+               <a class="premium-btn" href="#waitlist-section" 
                   aria-label="Unlock Premium Intelligence">
                Unlock Premium Intelligence
                </a>
@@ -882,7 +949,7 @@
                      <span>at a glance</span>
                   </p>
                </div>
-               <a class="btn-primary" href="#"
+               <a class="btn-primary" href="#waitlist-section"
                   aria-label="Add Stock to Watchlist">
                <i class="fa-solid fa-bookmark"></i>
                Add Stock
@@ -1041,10 +1108,10 @@
                </div>
             </div>
             <!-- BUTTON -->
-            <button class="sip-btn" aria-label="Calculate Wealth">
+            <a href="#waitlist-section" class="sip-btn" aria-label="Calculate Wealth">
             Calculate Wealth
             <i class="fa-solid fa-paper-plane"></i>
-            </button>
+            </a>
          </div>
       </div>
       <!-- WHY CHOOSE STOCKAI -->
@@ -1768,6 +1835,7 @@
                   <input type="hidden" name="time" id="timeField">
                   <button class="btn-primary contact-submit-btn" aria-label="Submit Message" type="submit">
                   <span id="btnText">Send Message</span>
+                  <i class="fa-solid fa-paper-plane"></i>
                   </button>
                </form>
                <div class="contact-success" id="successMessage">
@@ -1818,10 +1886,10 @@
                </div>
             </div>
             <div class="cta-buttons">
-               <a href="#" class="btn-primary">
+               <a href="#waitlist-section" class="btn-primary">
                Launch StockAI
                </a>
-               <a href="#features-section" class="btn-secondary">
+               <a href="#hero-section" class="btn-secondary">
                Explore Features
                <i class="fa-solid fa-arrow-down"></i>
                </a>
