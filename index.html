@@ -1,0 +1,2032 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="description" content="AI-powered stock intelligence platform for Indian markets.">
+      <meta name="keywords" content="StockAI, AI stocks, Indian stock market, NSE, BSE">
+      <meta name="author" content="Umang Kumar">
+      <meta name="theme-color" content="#7B0DF0">
+      <meta property="og:title" content="StockAI">
+      <meta property="og:description" content="Think Smart. Trade Smarter.">
+      <meta property="og:image" content="preview.png">
+      <title>StockAI – Think Smart. Trade Smarter.</title>
+      <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+      <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-solid-900.woff2"
+         as="font" type="font/woff2" crossorigin>
+      <link rel="stylesheet" href="style.css">
+      <link
+         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@400;600;700;800&display=swap"
+         rel="stylesheet">
+   </head>
+   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+   <body>
+      <!-- FLOATING FINTECH ICONS -->
+      <div class="floating-icons-bg">
+         <i class="fa-solid fa-arrow-trend-up fi fi2"></i>
+         <i class="fa-solid fa-chart-pie fi fi3"></i>
+         <i class="fa-solid fa-wallet fi fi4"></i>
+         <i class="fa-solid fa-indian-rupee-sign fi fi5"></i>
+         <i class="fa-solid fa-chart-column fi fi7"></i>
+         <i class="fa-solid fa-sack-dollar fi fi8"></i>
+         <i class="fa-solid fa-briefcase fi fi9"></i>
+         <i class="fa-solid fa-building-columns fi fi10"></i>
+         <i class="fa-solid fa-money-bill-trend-up fi fi12"></i>
+      </div>
+      <!-- NAV -->
+      <nav>
+         <a class="nav-logo" href="#hero-section">
+            <div class="stockiq-header" style="display: flex; gap: 6px; align-items: baseline;">
+               <div style="display: flex; gap: 3px; align-items: center;">
+                  <img src="app-icon-512.png" alt="StockIQ Logo" class="logo-img" style="height: 55px;">
+                  <div style="font-family: var(--font-heading); font-size: 30px; font-weight: bold; color: #1E2A38;">
+                     <div class="stock-logo" style="display: inline-flex; margin-bottom: -5px;">
+                        <div class="logo-text">Stock</div>
+                        <span style="color: #7B0DF0;">AI</span>
+                     </div>
+                     <div class="logo-sub">Think Smart. Trade Smarter.</div>
+                  </div>
+               </div>
+            </div>
+         </a>
+         <div class="nav-links">
+            <a href="#hero-section" aria-label="Home" class="active">Home</a>
+            <a href="#screener-section" aria-label="AI Stock Screener">AI Stock Screener</a>
+            <a href="#company-section" aria-label="Sectors and Companies">Sectors &amp; Companies</a>
+            <a href="#news-section" aria-label="Latest News">News</a>
+            <!-- <a href="#watchlist-section" aria-label="My Watchlist">My Watchlist</a> -->
+            <a href="#contact-section" aria-label="Contact Us">Contact</a>
+         </div>
+         <!-- Login/Signup -->
+         <div class="nav-right">
+            <!-- Theme Toggle -->
+            <div class="theme-switch" id="themeToggle">
+               <div class="theme-thumb"></div>
+               <button class="theme-option active" aria-label="theme-light" data-theme="light">
+               <i class="fas fa-sun"></i>
+               </button>
+               <button class="theme-option" aria-label="theme-dark" data-theme="dark">
+               <i class="fas fa-moon"></i>
+               </button>
+            </div>
+            <!-- <a class="nav-login-glass" target="_blank" href="#"
+               aria-label="Login">
+            <i class="fas fa-user"></i> <span>Login</span>
+            </a> -->
+         </div>
+      </nav>
+      <div class="bg-glow"></div>
+      <!-- HERO -->
+      <section class="hero-section" id="hero-section">
+         <div class="hero">
+            <div class="hero-left">
+               <div class="hero-badge">
+                  <i class="fa-solid fa-robot"></i>
+                  AI-Powered Stock Intelligence
+               </div>
+               <h1>Ready to Invest<br><span>Smarter with AI?</span></h1>
+               <p class="hero-desc">AI-powered stock screening and real-time insights for Indian markets — NIFTY, SENSEX, BSE
+                  and beyond.
+               </p>
+               <div class="hero-actions">
+                  <div class="hero-search">
+                     <div class="search-bar">
+                        <svg width="18" height="18" fill="none" stroke="#9ca3af" stroke-width="2" viewBox="0 0 24 24">
+                           <circle cx="11" cy="11" r="8" />
+                           <path d="M21 21l-4.35-4.35" />
+                        </svg>
+                        <input type="text" placeholder="Search company name (e.g., Reliance, HDFC Bank…)">
+                     </div>
+                  </div>
+                  <a href="#" class="btn-primary"
+                     aria-label="Start Analysis">Start
+                  Analysis <i class="fa-solid fa-paper-plane"></i></a>
+               </div>
+               <div class="hero-stats">
+                  <div class="stat-item">
+                     <strong class="hero-counter" data-target="5000">0</strong>
+                     <span>Listed Companies</span>
+                  </div>
+                  <div class="stat-item"><strong>Real-time</strong><span>Market Data</span></div>
+                  <div class="stat-item"><strong>AI-Powered</strong><span>Screening</span></div>
+               </div>
+            </div>
+            <div class="hero-card">
+               <div class="stock-header">
+                  <div style="display:flex;align-items:center;gap:8px;">
+                     <div class="stock-avatar">SB</div>
+                     <div class="stock-name-block">
+                        <div class="stock-name">State Bank of India</div>
+                        <div class="stock-sub">NSE · SBIN</div>
+                     </div>
+                  </div>
+                  <div class="stock-badge">+0.24%</div>
+               </div>
+               <div class="stock-range">52W Range ₹1,234.70 – ₹781.70</div>
+               <div class="chart-area">
+                  <svg viewBox="0 0 400 90" preserveAspectRatio="none">
+                     <defs>
+                        <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">
+                           <stop offset="0%" stop-color="#6c47ff" stop-opacity=".25" />
+                           <stop offset="100%" stop-color="#6c47ff" stop-opacity="0" />
+                        </linearGradient>
+                     </defs>
+                     <path
+                        d="M0 80 C40 78 70 70 100 60 C140 46 160 42 200 35 C240 28 270 24 310 18 C340 14 370 10 400 6 L400 90 L0 90 Z"
+                        fill="url(#hg)" />
+                     <path d="M0 80 C40 78 70 70 100 60 C140 46 160 42 200 35 C240 28 270 24 310 18 C340 14 370 10 400 6"
+                        fill="none" stroke="#6c47ff" stroke-width="2.5" stroke-linecap="round" />
+                  </svg>
+               </div>
+               <div style="display:flex;align-items:flex-end;justify-content:flex-end;margin-bottom:10px;">
+                  <div class="stock-current">
+                     <div style="font-size:11px;color:var(--text-muted);">Current</div>
+                     <div class="stock-price">₹980.00</div>
+                     <div class="stock-change-green">▲ +₹13.00</div>
+                  </div>
+               </div>
+               <div class="stock-stats">
+                  <div class="stock-stat">
+                     <div class="stock-stat-label">High</div>
+                     <div class="stock-stat-val">₹988</div>
+                  </div>
+                  <div class="stock-stat">
+                     <div class="stock-stat-label">Low</div>
+                     <div class="stock-stat-val">₹965</div>
+                  </div>
+                  <div class="stock-stat">
+                     <div class="stock-stat-label">Mar cap</div>
+                     <div class="stock-stat-val">9.06 LCr</div>
+                  </div>
+               </div>
+               <div class="ai-signal">
+                  <div class="ai-dot"></div>
+                  AI Signal — <strong>Strong Buy!</strong>
+               </div>
+            </div>
+         </div>
+         </section>
+         <!-- =========================
+         EARLY ACCESS WAITLIST
+         ========================= -->
+         <div class="waitlist-section">
+            <div class="waitlist-glow"></div>
+            <div class="waitlist-card">
+               <div class="hero-badge">
+                  <i class="fa-solid fa-rocket"></i>
+                  Launching Soon
+               </div>
+               <h2>
+                  Get Early Access to
+                  <span>StockAI</span>
+               </h2>
+               <p>
+                  Be among the first investors to experience AI-powered stock screening,
+                  portfolio intelligence, watchlists, and smart investing insights.
+               </p>
+               <div class="waitlist-counter">
+                  🚀 Join early investors waiting for launch
+               </div>
+               <form class="waitlist-form" id="waitlistForm">
+                  <input type="email" id="waitlistEmail" placeholder="Enter your email address" required aria-label="Email Address">
+                  <button type="submit" aria-label="Notify Me" class="btn-primary" id="notifyBtn">
+                     Notify Me
+                     <i class="fa-solid fa-paper-plane"></i>
+                  </button>
+               </form>
+               <div id="successMsg" class="waitlist-success"></div>
+               <div class="waitlist-note">
+                  No spam. Only product launch updates.
+               </div>
+            </div>
+         </div>
+      <!-- TICKER -->
+      <div class="ticker-wrap">
+         <div class="ticker-inner" id="ticker">
+            <span class="ticker-item"><span class="name">BSE BANKEX</span><span class="val">62,353.82</span><span
+               class="chg down">▼ -1.18%</span></span>
+            <span class="ticker-item"><span class="name">NIFTY 50</span><span class="val">24,176.15</span><span
+               class="chg down">▼ -0.62%</span></span>
+            <span class="ticker-item"><span class="name">BANKNIFTY</span><span class="val">55,310.55</span><span
+               class="chg down">▼ -1.31%</span></span>
+            <span class="ticker-item"><span class="name">BSE SENSEX</span><span class="val">77,328.19</span><span
+               class="chg down">▼ -0.66%</span></span>
+            <span class="ticker-item"><span class="name">NIFTY MIDCAP</span><span class="val">14,491.75</span><span
+               class="chg down">▼ -0.41%</span></span>
+            <span class="ticker-item"><span class="name">INDIA VIX</span><span class="val">16.84</span><span class="chg up">▲
+            +1.32%</span></span>
+            <span class="ticker-item"><span class="name">NIFTY PHARMA</span><span class="val">24,110.30</span><span
+               class="chg down">▼ -0.10%</span></span>
+            <span class="ticker-item"><span class="name">NIFTY IT</span><span class="val">29,394.20</span><span
+               class="chg up">▲ +1.21%</span></span>
+            <span class="ticker-item"><span class="name">NIFTY COMMODITIES</span><span class="val">10,345.10</span><span
+               class="chg down">▼ -0.84%</span></span>
+         </div>
+      </div>
+      <!-- FEATURES -->
+      <div class="section reveal" id="features-section">
+         <div class="section-header">
+            <div class="hero-badge">
+               <i class="fa-solid fa-rocket"></i>
+               Smart Investing Platform
+            </div>
+            <h2 class="section-title">
+               Everything You Need
+               <span>to Invest Smarter</span>
+            </h2>
+            <p class="section-sub">
+               AI-powered insights, smart screening, and real-time market intelligence—
+               plus seamless portfolio management and live updates on your favorite stocks.
+            </p>
+         </div>
+         <div class="features-grid">
+            <div class="feature-card">
+               <div class="feature-icon" style="background:#ede9ff;">🤖</div>
+               <h3>AI-Powered Analysis</h3>
+               <p>AI-powered analysis to deep-dive into market conditions and anomalies.</p>
+            </div>
+            <div class="feature-card" style="transition-delay:.1s">
+               <div class="feature-icon" style="background:#dbeafe;">📊</div>
+               <h3>Deep Market Insights</h3>
+               <p>Know what is said about deep market moves with real-time intelligence.</p>
+            </div>
+            <div class="feature-card" style="transition-delay:.2s">
+               <div class="feature-icon" style="background:#dcfce7;">💼</div>
+               <h3>Comprehensive Portfolio Tools</h3>
+               <p>Comprehensive tools for tracking and optimizing your portfolio performance.</p>
+            </div>
+            <div class="feature-card" style="transition-delay:.3s">
+               <div class="feature-icon" style="background:#fef9c3;">📰</div>
+               <h3>Real-Time Financial News</h3>
+               <p>Real-time financial news to stay on top of market-moving events.</p>
+            </div>
+         </div>
+      </div>
+      <!-- COMPANY INSIGHTS -->
+      <div class="company-section" id="company-section">
+         <div class="company-inner">
+            <div class="reveal company-heading">
+               <div class="hero-badge">
+                  <i class="fa-solid fa-building"></i>
+                  Company Insights
+               </div>
+               <h2>
+                  <span class="gradient-text">AI-Powered</span>
+                  Company Intelligence
+               </h2>
+               <p class="section-sub">
+                  AI-Driven Comprehensive Analysis of Leading Indian Companies
+               </p>
+            </div>
+            <div class="company-layout reveal">
+               <div class="company-card">
+                  <div class="company-header">
+                     <div class="stock-avatar">RI</div>
+                     <div>
+                        <div class="company-name">Reliance Industries</div>
+                        <div class="company-sector">Energy &amp; Petrochemicals</div>
+                     </div>
+                  </div>
+                  <div class="company-price-big">₹2,435.5</div>
+                  <div style="color:var(--accent-green);font-size:13px;font-weight:600;margin-top:4px;">▲ +43.25 (+1.81%)</div>
+                  <div class="company-chart">
+                     <svg viewBox="0 0 300 60" preserveAspectRatio="none">
+                        <path d="M0 50 C40 48 70 42 100 35 C140 26 170 20 210 15 C240 12 270 8 300 5" fill="none"
+                           stroke="var(--accent-green)" stroke-width="2" stroke-linecap="round" />
+                     </svg>
+                  </div>
+                  <div style="font-size:10px;color:var(--accent-green);font-weight:600;">▲ Latest 2023</div>
+                  <div class="company-meta">
+                     <div class="meta-item">
+                        <div class="meta-label">Market Cap</div>
+                        <div class="meta-val">₹16.5L Cr</div>
+                     </div>
+                     <div class="meta-item">
+                        <div class="meta-label">CEO</div>
+                        <div class="meta-val">Mukesh Ambani</div>
+                     </div>
+                     <div class="meta-item">
+                        <div class="meta-label">P/E Ratio</div>
+                        <div class="meta-val">25.08</div>
+                     </div>
+                     <div class="meta-item">
+                        <div class="meta-label">Dividend</div>
+                        <div class="meta-val">0.39%</div>
+                     </div>
+                  </div>
+               </div>
+               <div class="company-stats-grid">
+                  <div class="stat-card">
+                     <div class="stat-icon"><i class="fa-solid fa-arrow-up"></i></div>
+                     <div>
+                        <div class="stat-card-label">52W High</div>
+                        <div class="stat-card-val">₹2,973.2</div>
+                     </div>
+                  </div>
+                  <div class="stat-card">
+                     <div class="stat-icon"><i class="fa-solid fa-arrow-down"></i></div>
+                     <div>
+                        <div class="stat-card-label">52W Low</div>
+                        <div class="stat-card-val">₹2,221.05</div>
+                     </div>
+                  </div>
+                  <div class="stat-card">
+                     <div class="stat-icon"><i class="fa-solid fa-coins"></i></div>
+                     <div>
+                        <div class="stat-card-label">Revenue</div>
+                        <div class="stat-card-val">₹8.97L Cr</div>
+                     </div>
+                  </div>
+                  <div class="stat-card">
+                     <div class="stat-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                     <div>
+                        <div class="stat-card-label">ROE</div>
+                        <div class="stat-card-val">11.2%</div>
+                     </div>
+                  </div>
+                  <div class="stat-card">
+                     <div class="stat-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                     <div>
+                        <div class="stat-card-label">Debt/Equity</div>
+                        <div class="stat-card-val">0.45</div>
+                     </div>
+                  </div>
+                  <div class="stat-card">
+                     <div class="stat-icon"><i class="fa-solid fa-industry"></i></div>
+                     <div>
+                        <div class="stat-card-label">Sector</div>
+                        <div class="stat-card-val">Energy</div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- AI SCREENER -->
+      <div class="screener-section reveal" id="screener-section">
+         <div class="screener-heading">
+            <div class="hero-badge">
+               <i class="fa-solid fa-wand-magic-sparkles"></i>
+               AI Stock Scanner
+            </div>
+            <h2 class="screener-title">
+               Next-Gen
+               <span>AI Stock Screener</span>
+            </h2>
+            <p class="screener-sub">
+               Ask natural language queries and instantly discover high-potential stocks powered by AI.
+            </p>
+         </div>
+         <div class="screener-box">
+            <div class="screener-input-row">
+               <!-- <span style="font-size:50px;background: linear-gradient(90deg, #6c47ff, #22c55e); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">✦</span> -->
+               <span class="ai-star">✦</span>
+               <input type="text" placeholder="Ask your stock screener: Show undervalued tech stocks with high growth.">
+               <a class="btn-primary" href="#"
+                  style="white-space:nowrap;" aria-label="Search Stocks">Search</a>
+            </div>
+            <div class="screener-chips">
+               <span class="chip">Find high dividend stocks above 3%</span>
+               <span class="chip">IT stocks with low P/E ratio under 20</span>
+               <span class="chip">Show undervalued tech stocks with high growth</span>
+               <span class="chip">Nifty 50 stocks with RSI below 30</span>
+               <span class="chip">Large-cap banking stocks with strong ROE</span>
+            </div>
+            <div class="ai-response-box">
+               <div class="ai-response-header">
+                  <div class="ai-dot"></div>
+                  <span>StockAI Response</span>
+               </div>
+               <div class="ai-response-text"></div>
+            </div>
+         </div>
+         <div class="screener-results">
+            <div class="screener-card">
+               <div class="screener-card-top">
+                  <div class="sc-name-wrap">
+                     <div class="sc-avatar">HD</div>
+                     <div>
+                        <div class="sc-name">HDFCBANK</div>
+                        <div class="sc-sector">Banking</div>
+                     </div>
+                  </div>
+                  <span class="badge-buy">Buy</span>
+               </div>
+               <div class="sc-price">₹1,678.45</div>
+               <div class="sc-change" style="color:var(--accent-green);">+1.43%</div>
+               <div class="sc-meta">
+                  <div class="sc-meta-item">
+                     <div style="font-size:10px;color:var(--text-muted)">P/E Ratio</div>
+                     <div style="font-size:13px;font-weight:700;font-family:var(--font-heading);">18.4x</div>
+                  </div>
+                  <div class="sc-meta-item">
+                     <div style="font-size:10px;color:var(--text-muted)">Dividend</div>
+                     <div style="font-size:13px;font-weight:700;font-family:var(--font-heading);">1.2%</div>
+                  </div>
+               </div>
+            </div>
+            <div class="screener-card">
+               <div class="screener-card-top">
+                  <div class="sc-name-wrap">
+                     <div class="sc-avatar" style="background:#e0f2fe;color:#0284c7;">IC</div>
+                     <div>
+                        <div class="sc-name">ICICIBANK</div>
+                        <div class="sc-sector">Banking</div>
+                     </div>
+                  </div>
+                  <span class="badge-hold">Hold</span>
+               </div>
+               <div class="sc-price">₹1,134.7</div>
+               <div class="sc-change" style="color:var(--accent-red);">-0.73%</div>
+               <div class="sc-meta">
+                  <div class="sc-meta-item">
+                     <div style="font-size:10px;color:var(--text-muted)">P/E Ratio</div>
+                     <div style="font-size:13px;font-weight:700;font-family:var(--font-heading);">16.9x</div>
+                  </div>
+                  <div class="sc-meta-item">
+                     <div style="font-size:10px;color:var(--text-muted)">Dividend</div>
+                     <div style="font-size:13px;font-weight:700;font-family:var(--font-heading);">0.9%</div>
+                  </div>
+               </div>
+            </div>
+            <div class="screener-card">
+               <div class="screener-card-top">
+                  <div class="sc-name-wrap">
+                     <div class="sc-avatar" style="background:#dcfce7;color:#16a34a;">SB</div>
+                     <div>
+                        <div class="sc-name">SBIN</div>
+                        <div class="sc-sector">Banking</div>
+                     </div>
+                  </div>
+                  <span class="badge-buy">Buy</span>
+               </div>
+               <div class="sc-price">₹784.2</div>
+               <div class="sc-change" style="color:var(--accent-green);">+1.61%</div>
+               <div class="sc-meta">
+                  <div class="sc-meta-item">
+                     <div style="font-size:10px;color:var(--text-muted)">P/E Ratio</div>
+                     <div style="font-size:13px;font-weight:700;font-family:var(--font-heading);">9.7x</div>
+                  </div>
+                  <div class="sc-meta-item">
+                     <div style="font-size:10px;color:var(--text-muted)">Dividend</div>
+                     <div style="font-size:13px;font-weight:700;font-family:var(--font-heading);">1.8%</div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- NEWS -->
+      <div class="news-section" id="news-section">
+         <div class="news-inner reveal">
+            <div class="news-heading">
+               <div class="hero-badge">
+                  <i class="fa-solid fa-newspaper"></i>
+                  Market Updates
+               </div>
+               <h2>
+                  <span>Latest News</span>
+                  on Indian Stocks
+               </h2>
+               <p class="section-sub">
+                  Stay updated with real-time insights, trends,
+                  and key financial developments
+               </p>
+            </div>
+            <div class="news-grid">
+               <div class="news-card">
+                  <div class="news-thumb" style="background:linear-gradient(135deg,#ede9ff,#dbeafe);">📈<span
+                     class="news-tag tag-equities">Equities</span></div>
+                  <div class="news-body">
+                     <div class="news-title">Reliance Industries hits record high amid FII inflows</div>
+                     <div class="news-excerpt">Reliance shares surged to an all-time high as foreign institutional investors
+                        poured over…
+                     </div>
+                     <div class="news-footer"><span class="news-source">Economic Times</span><span>3 hours ago</span></div>
+                  </div>
+               </div>
+               <div class="news-card">
+                  <div class="news-thumb" style="background:linear-gradient(135deg,#fef9c3,#fde68a);">🏛️<span
+                     class="news-tag tag-policy">Monetary Policy</span></div>
+                  <div class="news-body">
+                     <div class="news-title">RBI Holds Repo Rate at 6.5% for Fifth Consecutive Meeting</div>
+                     <div class="news-excerpt">The Reserve Bank of India's MPC unanimously voted to keep the repo rate unchanged
+                        at 6.5…
+                     </div>
+                     <div class="news-footer"><span class="news-source">The Economic Times</span><span>1 hour ago</span></div>
+                  </div>
+               </div>
+               <div class="news-card">
+                  <div class="news-thumb" style="background:linear-gradient(135deg,#dbeafe,#bfdbfe);">💻<span
+                     class="news-tag tag-tech">Technology</span></div>
+                  <div class="news-body">
+                     <div class="news-title">IT Sector Leads Rally as TCS, Infosys Report Strong Q3 Numbers</div>
+                     <div class="news-excerpt">Indian IT majors TCS and Infosys beat analyst estimates for Q3 FY24, with deal
+                        wins surging…
+                     </div>
+                     <div class="news-footer"><span class="news-source">Business Standard</span><span>3 hours ago</span></div>
+                  </div>
+               </div>
+               <div class="news-card">
+                  <div class="news-thumb" style="background:linear-gradient(135deg,#dcfce7,#bbf7d0);">🏢<span
+                     class="news-tag tag-corp">Corporate</span></div>
+                  <div class="news-body">
+                     <div class="news-title">Reliance AGM 2024: Mukesh Ambani Outlines Green Energy Vision</div>
+                     <div class="news-excerpt">At the annual general meeting, Reliance Industries chairman Mukesh Ambani
+                        reiterated…
+                     </div>
+                     <div class="news-footer"><span class="news-source">Mint</span><span>5 hours ago</span></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- TRENDING STOCKS -->
+      <div class="trending-section reveal" id="trending-section">
+         <div class="trending-heading">
+            <div class="hero-badge">
+               <i class="fa-solid fa-chart-line"></i>
+               Market Momentum
+            </div>
+            <h2>
+               <span>Today's Trending</span>
+               Stocks
+            </h2>
+            <p class="section-sub">
+               Discover the most active, high-volume,
+               and fast-moving stocks in today's market session
+            </p>
+         </div>
+         <div class="trending-grid">
+            <div class="trend-card">
+               <div class="trend-top">
+                  <div>
+                     <div class="trend-name">TIPSMUSIC</div>
+                     <div class="trend-sub">Tips Music Ltd</div>
+                  </div>
+                  <span class="badge-bear">Bearish</span>
+               </div>
+               <div class="trend-chart">
+                  <svg viewBox="0 0 300 48" preserveAspectRatio="none">
+                     <path d="M0 8 C50 10 100 18 150 26 C200 34 250 40 300 44" fill="none" stroke="var(--accent-red)"
+                        stroke-width="2" />
+                  </svg>
+               </div>
+               <div class="trend-price">654.50</div>
+               <div class="trend-ohlc">
+                  <div class="ohlc-item">
+                     <div class="ohlc-label">Open</div>
+                     <div class="ohlc-val">700.00</div>
+                  </div>
+                  <div class="ohlc-item">
+                     <div class="ohlc-label">High</div>
+                     <div class="ohlc-val">718.00</div>
+                  </div>
+                  <div class="ohlc-item">
+                     <div class="ohlc-label">Low</div>
+                     <div class="ohlc-val">481.00</div>
+                  </div>
+               </div>
+            </div>
+            <div class="trend-card">
+               <div class="trend-top">
+                  <div>
+                     <div class="trend-name">ICICIAMC</div>
+                     <div class="trend-sub">ICICI Prudential Asset Management Co Ltd</div>
+                  </div>
+                  <span class="badge-bull">Bullish</span>
+               </div>
+               <div class="trend-chart">
+                  <svg viewBox="0 0 300 48" preserveAspectRatio="none">
+                     <path d="M0 40 C50 38 100 30 150 22 C200 14 250 8 300 4" fill="none" stroke="var(--accent-green)"
+                        stroke-width="2" />
+                  </svg>
+               </div>
+               <div class="trend-price">3,302.00</div>
+               <div class="trend-ohlc">
+                  <div class="ohlc-item">
+                     <div class="ohlc-label">Open</div>
+                     <div class="ohlc-val">3,550.44</div>
+                  </div>
+                  <div class="ohlc-item">
+                     <div class="ohlc-label">High</div>
+                     <div class="ohlc-val">3,603.00</div>
+                  </div>
+                  <div class="ohlc-item">
+                     <div class="ohlc-label">Low</div>
+                     <div class="ohlc-val">2529.32</div>
+                  </div>
+               </div>
+            </div>
+            <div class="trend-card">
+               <div class="trend-top">
+                  <div>
+                     <div class="trend-name">OFSS</div>
+                     <div class="trend-sub">Oracle Financial Services Software Ltd</div>
+                  </div>
+                  <span class="badge-bull">Bullish</span>
+               </div>
+               <div class="trend-chart">
+                  <svg viewBox="0 0 300 48" preserveAspectRatio="none">
+                     <path d="M0 40 C50 38 100 30 150 22 C200 14 250 8 300 4" fill="none" stroke="var(--accent-green)"
+                        stroke-width="2" />
+                  </svg>
+               </div>
+               <div class="trend-price">9,642.88</div>
+               <div class="trend-ohlc">
+                  <div class="ohlc-item">
+                     <div class="ohlc-label">Open</div>
+                     <div class="ohlc-val">9,610.40</div>
+                  </div>
+                  <div class="ohlc-item">
+                     <div class="ohlc-label">High</div>
+                     <div class="ohlc-val">9,950.08</div>
+                  </div>
+                  <div class="ohlc-item">
+                     <div class="ohlc-label">Low</div>
+                     <div class="ohlc-val">6,232.75</div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- PORTFOLIO SECTION -->
+      <div class="portfolio-section reveal" id="portfolio-section">
+         <div class="portfolio-top">
+            <div class="portfolio-left">
+               <div class="hero-badge">
+                  <i class="fa-solid fa-wallet"></i>
+                  AI Portfolio Intelligence
+               </div>
+               <h2>
+                  Track Your Wealth
+                  <span>In Real-Time</span>
+               </h2>
+               <p>
+                  Smart portfolio analytics with live performance insights,
+                  AI signals, holdings overview, and sector allocation.
+               </p>
+            </div>
+            <a href="#" class="btn-primary"
+               aria-label="Open Portfolio">
+            Open Portfolio
+            </a>
+         </div>
+         <!-- BIG MAIN CARD -->
+         <div class="portfolio-main-card">
+            <div class="portfolio-main-left">
+               <div class="portfolio-total-label">
+                  Total Portfolio Value
+               </div>
+               <div class="portfolio-total-value">
+                  ₹14.82L
+               </div>
+               <div class="portfolio-profit">
+                  <i class="fa-solid fa-arrow-trend-up"></i>
+                  +₹52,340 Today (+3.66%)
+               </div>
+               <div class="portfolio-mini-stats">
+                  <div class="mini-stat">
+                     <span>Invested</span>
+                     <strong class="invested">₹12.47L</strong>
+                  </div>
+                  <div class="mini-stat">
+                     <span>Current</span>
+                     <strong class="current">₹14.82L</strong>
+                  </div>
+                  <div class="mini-stat">
+                     <span>Total Return</span>
+                     <strong class="return">+18.84%</strong>
+                  </div>
+               </div>
+            </div>
+            <!-- CHART -->
+            <div class="portfolio-chart">
+               <svg viewBox="0 0 400 180" preserveAspectRatio="none">
+                  <defs>
+                     <linearGradient id="portfolioGradient" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#7c4dff" stop-opacity=".35" />
+                        <stop offset="100%" stop-color="#7c4dff" stop-opacity="0" />
+                     </linearGradient>
+                  </defs>
+                  <path
+                     d="M0 150 C40 145 70 120 100 110 C140 95 170 85 200 90 C240 95 260 70 300 55 C340 40 370 28 400 15 L400 180 L0 180 Z"
+                     fill="url(#portfolioGradient)" />
+                  <path d="M0 150 C40 145 70 120 100 110 C140 95 170 85 200 90 C240 95 260 70 300 55 C340 40 370 28 400 15"
+                     fill="none" stroke="#7c4dff" stroke-width="4" stroke-linecap="round" />
+               </svg>
+            </div>
+         </div>
+         <!-- HOLDINGS -->
+         <div class="portfolio-holdings">
+            <div class="portfolio-table-head">
+               <span>Stock</span>
+               <span>Qty</span>
+               <span>Current Value</span>
+               <span>Return</span>
+            </div>
+            <div class="holding-row">
+               <div class="holding-stock">
+                  <div class="holding-logo reliance">
+                     RI
+                  </div>
+                  <div>
+                     <div class="holding-name">RELIANCE</div>
+                     <div class="holding-sector">Energy</div>
+                  </div>
+               </div>
+               <span>25</span>
+               <span>₹60,875</span>
+               <span class="positive">
+               +5.82%
+               </span>
+            </div>
+            <div class="holding-row">
+               <div class="holding-stock">
+                  <div class="holding-logo hdfc">
+                     HD
+                  </div>
+                  <div>
+                     <div class="holding-name">HDFCBANK</div>
+                     <div class="holding-sector">Banking</div>
+                  </div>
+               </div>
+               <span>18</span>
+               <span>₹29,640</span>
+               <span class="positive">
+               +2.45%
+               </span>
+            </div>
+            <div class="holding-row">
+               <div class="holding-stock">
+                  <div class="holding-logo infy">
+                     IN
+                  </div>
+                  <div>
+                     <div class="holding-name">INFY</div>
+                     <div class="holding-sector">Technology</div>
+                  </div>
+               </div>
+               <span>30</span>
+               <span>₹47,430</span>
+               <span class="negative">
+               -1.14%
+               </span>
+            </div>
+         </div>
+      </div>
+      <!-- =========================
+         AI PORTFOLIO PREMIUM
+         ========================= -->
+      <div class="premium-ai-section">
+         <!-- LEFT -->
+         <div class="premium-left">
+            <div class="premium-badge">
+               <i class="fa-solid fa-crown"></i>
+               Premium AI Portfolio
+            </div>
+            <h2>
+               AI Portfolio
+               <span>Intelligence</span>
+            </h2>
+            <p>
+               Analyze your portfolio stocks using advanced AI signals,
+               sector intelligence, bullish/bearish trends, and smart risk analysis.
+            </p>
+            <!-- FEATURES -->
+            <div class="premium-features">
+               <div class="premium-feature-card">
+                  <i class="fa-solid fa-brain"></i>
+                  <div>
+                     <h4>AI Buy/Sell Signals</h4>
+                     <span>Smart bullish & bearish analysis</span>
+                  </div>
+               </div>
+               <div class="premium-feature-card">
+                  <i class="fa-solid fa-chart-pie"></i>
+                  <div>
+                     <h4>Portfolio Risk Meter</h4>
+                     <span>AI-based diversification score</span>
+                  </div>
+               </div>
+               <div class="premium-feature-card">
+                  <i class="fa-solid fa-bell"></i>
+                  <div>
+                     <h4>Smart AI Alerts</h4>
+                     <span>Real-time portfolio notifications</span>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <!-- RIGHT -->
+         <div class="premium-right">
+            <div class="premium-card-glow"></div>
+            <div class="premium-card">
+               <div class="premium-top">
+                  <div class="premium-icon">
+                     <i class="fa-solid fa-crown"></i>
+                  </div>
+                  <div class="premium-plan">
+                     <span>StockAI Premium</span>
+                     <small>Portfolio Intelligence</small>
+                  </div>
+               </div>
+               <div class="premium-price">
+                  First 5 Stocks
+                  <span>Free</span>
+               </div>
+               <p class="premium-desc">
+                  Free users can analyze up to 5 portfolio stocks with AI.
+                  Upgrade anytime for unlimited analysis and advanced insights.
+               </p>
+               <!-- LIST -->
+               <div class="premium-list">
+                  <div>
+                     <i class="fa-solid fa-circle-check"></i>
+                     Unlimited AI Analysis
+                  </div>
+                  <div>
+                     <i class="fa-solid fa-circle-check"></i>
+                     Portfolio Health Score
+                  </div>
+                  <div>
+                     <i class="fa-solid fa-circle-check"></i>
+                     Smart Buy/Sell Signals
+                  </div>
+                  <div>
+                     <i class="fa-solid fa-circle-check"></i>
+                     AI Risk & Sector Insights
+                  </div>
+               </div>
+               <a class="premium-btn" href="#" 
+                  aria-label="Unlock Premium Intelligence">
+               Unlock Premium Intelligence
+               </a>
+            </div>
+         </div>
+      </div>
+      <!-- WATCHLIST -->
+      <div class="watchlist-section reveal" id="watchlist-section">
+         <div class="watchlist-inner">
+            <div class="watchlist-header">
+               <div class="watchlist-heading">
+                  <div class="hero-badge">
+                     <i class="fa-solid fa-eye"></i>
+                     Smart Tracking
+                  </div>
+                  <h2>
+                     <span>My Watchlist</span>
+                  </h2>
+                  <p class="watchlist-sub">
+                     Track your favourite stocks
+                     <span>at a glance</span>
+                  </p>
+               </div>
+               <a class="btn-primary" href="#"
+                  aria-label="Add Stock to Watchlist">
+               <i class="fa-solid fa-bookmark"></i>
+               Add Stock
+               </a>
+            </div>
+            <div class="watchlist-table">
+               <div class="wl-head">
+                  <span>STOCK</span><span>PRICE</span><span>CHANGE</span><span>CHART</span>
+               </div>
+               <div class="wl-row">
+                  <div>
+                     <div class="wl-stock-name">NESTLEIND</div>
+                     <div class="wl-stock-type">Nestle India Ltd</div>
+                  </div>
+                  <div class="wl-price">1,466.06</div>
+                  <div class="wl-change-up">+1.78%</div>
+                  <div class="mini-chart">
+                     <svg viewBox="0 0 80 30" preserveAspectRatio="none">
+                        <path d="M0 25 C20 20 40 12 80 4" fill="none" stroke="var(--accent-green)" stroke-width="2" />
+                     </svg>
+                  </div>
+               </div>
+               <div class="wl-row">
+                  <div>
+                     <div class="wl-stock-name">BRITANNIA</div>
+                     <div class="wl-stock-type">Britannia Industries Ltd</div>
+                  </div>
+                  <div class="wl-price">5,709.50</div>
+                  <div class="wl-change-up">+0.83%</div>
+                  <div class="mini-chart">
+                     <svg viewBox="0 0 80 30" preserveAspectRatio="none">
+                        <path d="M0 26 C20 22 50 14 80 5" fill="none" stroke="var(--accent-green)" stroke-width="2" />
+                     </svg>
+                  </div>
+               </div>
+               <div class="wl-row">
+                  <div>
+                     <div class="wl-stock-name">TRITURBINE</div>
+                     <div class="wl-stock-type">Triveni Turbine Ltd</div>
+                  </div>
+                  <div class="wl-price">575.23</div>
+                  <div class="wl-change-down">-1.21%</div>
+                  <div class="mini-chart">
+                     <svg viewBox="0 0 80 30" preserveAspectRatio="none">
+                        <path d="M0 4 C20 10 50 20 80 26" fill="none" stroke="var(--accent-red)" stroke-width="2" />
+                     </svg>
+                  </div>
+               </div>
+               <div class="wl-row">
+                  <div>
+                     <div class="wl-stock-name">AJANTPHARM</div>
+                     <div class="wl-stock-type">Ajanta Pharma Ltd</div>
+                  </div>
+                  <div class="wl-price">2,804.22</div>
+                  <div class="wl-change-down">-1.75%</div>
+                  <div class="mini-chart">
+                     <svg viewBox="0 0 80 30" preserveAspectRatio="none">
+                        <path d="M0 3 C20 8 50 18 80 27" fill="none" stroke="var(--accent-red)" stroke-width="2" />
+                     </svg>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- =========================
+         SIP CALCULATOR SECTION
+         ========================= -->
+      <div class="sip-section" id="sip-section">
+         <!-- LEFT CONTENT -->
+         <div class="sip-left">
+            <div class="hero-badge">
+               <i class="fa-solid fa-chart-line"></i>
+               AI Wealth Planning
+            </div>
+            <h2>
+               Smart <span>SIP Calculator</span>
+            </h2>
+            <p>
+               Estimate your future investment value using monthly SIP,
+               expected returns, and investment duration with modern AI-powered wealth planning.
+            </p>
+            <!-- FEATURES -->
+            <div class="sip-features">
+               <div class="sip-feature">
+                  <i class="fa-solid fa-bolt"></i>
+                  <div>
+                     <h4>Instant Wealth Projection</h4>
+                     <span>Get an instant projection of your wealth growth over time.</span>
+                  </div>
+               </div>
+               <div class="sip-feature">
+                  <i class="fa-solid fa-chart-pie"></i>
+                  <div>
+                     <h4>Visual Return Analysis</h4>
+                     <span>Visualize your investment growth with intuitive charts and graphs.</span>
+                  </div>
+               </div>
+               <div class="sip-feature">
+                  <i class="fa-solid fa-shield"></i>
+                  <div>
+                     <h4>Smart Financial Planning</h4>
+                     <span>Plan your investments using AI-driven insights and recommendations.</span>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <!-- CALCULATOR -->
+         <div class="sip-calculator">
+            <div class="sip-glow"></div>
+            <div class="sip-top">
+               <div class="sip-icon">
+                  <i class="fa-solid fa-calculator"></i>
+               </div>
+               <div>
+                  <h3>SIP Calculator</h3>
+                  <span>Coming Soon</span>
+               </div>
+            </div>
+            <!-- INPUT -->
+            <div class="sip-input-group">
+               <label>Monthly Investment</label>
+               <div class="sip-input-wrap">
+                  <span>₹</span>
+                  <input type="text" value="5000">
+               </div>
+            </div>
+            <!-- INPUT -->
+            <div class="sip-input-group">
+               <label>Expected Return (%)</label>
+               <div class="sip-input-wrap">
+                  <input type="text" value="12">
+                  <span>%</span>
+               </div>
+            </div>
+            <!-- INPUT -->
+            <div class="sip-input-group">
+               <label>Time Period</label>
+               <div class="sip-input-wrap">
+                  <input type="text" value="15">
+                  <span>Years</span>
+               </div>
+            </div>
+            <!-- RESULT -->
+            <div class="sip-result">
+               <div class="sip-result-card">
+                  <small>Invested Amount</small>
+                  <strong>₹9,00,000</strong>
+               </div>
+               <div class="sip-result-card active-result">
+                  <small>Estimated Returns</small>
+                  <strong>₹16,24,000</strong>
+               </div>
+               <div class="sip-result-card">
+                  <small>Total Value</small>
+                  <strong>₹25,24,000</strong>
+               </div>
+            </div>
+            <!-- BUTTON -->
+            <button class="sip-btn" aria-label="Calculate Wealth">
+            Calculate Wealth
+            <i class="fa-solid fa-paper-plane"></i>
+            </button>
+         </div>
+      </div>
+      <!-- WHY CHOOSE STOCKAI -->
+      <div class="why-section reveal" id="why-section">
+         <div class="why-inner">
+            <div class="why-stockai-heading">
+               <div class="hero-badge">
+                  <i class="fa-solid fa-fire"></i>
+                  Smart Investing Platform
+               </div>
+               <h2>
+                  Why Choose
+                  <span>StockAI?</span>
+               </h2>
+               <p class="why-stockai-sub">
+                  Built for modern investors with AI-powered intelligence,
+                  real-time market insights, and smart portfolio tools.
+               </p>
+            </div>
+            <div class="why-grid">
+               <!-- CARD -->
+               <div class="why-card">
+                  <div class="why-card-glow"></div>
+                  <div class="why-top">
+                     <div class="why-icon ai-icon">
+                        <i class="fa-solid fa-brain"></i>
+                     </div>
+                     <div class="why-badge">
+                        AI Powered
+                     </div>
+                  </div>
+                  <h3>AI Smart Signals</h3>
+                  <p>
+                     Get intelligent buy, sell, and hold signals powered by AI-driven market analysis and sentiment tracking.
+                  </p>
+                  <div class="why-arrow">
+                     <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </div>
+               </div>
+               <!-- CARD -->
+               <div class="why-card">
+                  <div class="why-card-glow"></div>
+                  <div class="why-top">
+                     <div class="why-icon screen-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                     </div>
+                     <div class="why-badge">
+                        Smart Scanner
+                     </div>
+                  </div>
+                  <h3>Advanced Stock Screening</h3>
+                  <p>
+                     Screen Indian stocks instantly using natural language queries and advanced AI filtering.
+                  </p>
+                  <div class="why-arrow">
+                     <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </div>
+               </div>
+               <!-- CARD -->
+               <div class="why-card">
+                  <div class="why-card-glow"></div>
+                  <div class="why-top">
+                     <div class="why-icon news-icon">
+                        <i class="fa-solid fa-newspaper"></i>
+                     </div>
+                     <div class="why-badge">
+                        Live Updates
+                     </div>
+                  </div>
+                  <h3>Real-Time Market News</h3>
+                  <p>
+                     Stay updated with financial news, company updates, sector trends, and market-moving events.
+                  </p>
+                  <div class="why-arrow">
+                     <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </div>
+               </div>
+               <!-- CARD -->
+               <div class="why-card">
+                  <div class="why-card-glow"></div>
+                  <div class="why-top">
+                     <div class="why-icon portfolio-icon">
+                        <i class="fa-solid fa-wallet"></i>
+                     </div>
+                     <div class="why-badge">
+                        Portfolio
+                     </div>
+                  </div>
+                  <h3>Portfolio Tracking</h3>
+                  <p>
+                     Track your holdings, monitor watchlists, and analyze your investment performance in one place.
+                  </p>
+                  <div class="why-arrow">
+                     <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </div>
+               </div>
+               <!-- CARD -->
+               <div class="why-card">
+                  <div class="why-card-glow"></div>
+                  <div class="why-top">
+                     <div class="why-icon fast-icon">
+                        <i class="fa-solid fa-bolt"></i>
+                     </div>
+                     <div class="why-badge">
+                        Fast UI
+                     </div>
+                  </div>
+                  <h3>Fast & Modern Experience</h3>
+                  <p>
+                     Enjoy blazing-fast performance with a smooth, modern, and responsive user interface.
+                  </p>
+                  <div class="why-arrow">
+                     <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </div>
+               </div>
+               <!-- CARD -->
+               <div class="why-card">
+                  <div class="why-card-glow"></div>
+                  <div class="why-top">
+                     <div class="why-icon secure-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                     </div>
+                     <div class="why-badge">
+                        Security
+                     </div>
+                  </div>
+                  <h3>Enterprise Security</h3>
+                  <p>
+                     Secure authentication and role-based access powered by Oracle APEX infrastructure.
+                  </p>
+                  <div class="why-arrow">
+                     <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- TRUSTED BY USERS -->
+      <div class="trust-users-section">
+         <div class="trusted-heading">
+            <div class="hero-badge">
+               <i class="fa-solid fa-shield-heart"></i>
+               Trusted by Investors
+            </div>
+            <h2>
+               Loved by
+               <span>Smart Traders</span>
+            </h2>
+            <p>
+               Thousands of investors use StockAI for smarter screening,
+               portfolio tracking, and AI-powered insights.
+            </p>
+         </div>
+         <!-- STATS -->
+         <div class="trust-stats-grid">
+            <div class="trust-stat-card">
+               <div class="trust-stat-icon purple">
+                  <i class="fa-solid fa-users"></i>
+               </div>
+               <div class="counter" data-target="2500">0</div>
+               <span>Active Investors</span>
+            </div>
+            <div class="trust-stat-card">
+               <div class="trust-stat-icon blue">
+                  <i class="fa-solid fa-chart-line"></i>
+               </div>
+               <div class="counter" data-target="5000">0</div>
+               <span>Stocks Covered</span>
+            </div>
+            <div class="trust-stat-card">
+               <div class="trust-stat-icon green">
+                  <i class="fa-solid fa-wallet"></i>
+               </div>
+               <div class="counter" data-target="12000">0</div>
+               <span>Portfolios Tracked</span>
+            </div>
+            <div class="trust-stat-card">
+               <div class="trust-stat-icon orange">
+                  <i class="fa-solid fa-bolt"></i>
+               </div>
+               <div class="counter" data-target="99">0</div>
+               <span>AI Accuracy %</span>
+            </div>
+         </div>
+         <!-- TESTIMONIAL CAROUSEL -->
+         <div class="testimonial-carousel">
+            <!-- CARD 1 -->
+            <div class="testimonial-card">
+               <div class="quote-icon">
+                  <i class="fa-solid fa-quote-right"></i>
+               </div>
+               <p>
+                  StockAI helped me discover high-growth stocks instantly.
+                  The AI screener is genuinely impressive.
+               </p>
+               <div class="testimonial-user">
+                  <div class="avatar avatar1">
+                     RS
+                  </div>
+                  <div>
+                     <h4>Rahul Sharma</h4>
+                     <span>Swing Trader</span>
+                  </div>
+               </div>
+            </div>
+            <!-- CARD 2 -->
+            <div class="testimonial-card">
+               <div class="quote-icon">
+                  <i class="fa-solid fa-quote-right"></i>
+               </div>
+               <p>
+                  Portfolio tracking and AI signals are super clean and easy
+                  to understand. Beautiful UI too.
+               </p>
+               <div class="testimonial-user">
+                  <div class="avatar avatar2">
+                     AP
+                  </div>
+                  <div>
+                     <h4>Ananya Patel</h4>
+                     <span>Long-Term Investor</span>
+                  </div>
+               </div>
+            </div>
+            <!-- CARD 3 -->
+            <div class="testimonial-card">
+               <div class="quote-icon">
+                  <i class="fa-solid fa-quote-right"></i>
+               </div>
+               <p>
+                  I use StockAI daily before market open.
+                  News + AI screener combination is amazing.
+               </p>
+               <div class="testimonial-user">
+                  <div class="avatar avatar3">
+                     VM
+                  </div>
+                  <div>
+                     <h4>Vikram Mehta</h4>
+                     <span>Options Trader</span>
+                  </div>
+               </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="testimonial-card">
+               <div class="quote-icon">
+                  <i class="fa-solid fa-quote-right"></i>
+               </div>
+               <p>
+                  The AI insights have transformed how I approach stock analysis.
+                  Highly recommended for serious investors.
+               </p>
+               <div class="testimonial-user">
+                  <div class="avatar avatar4">
+                     SK
+                  </div>
+                  <div>
+                     <h4>Simran Kaur</h4>
+                     <span>Day Trader</span>
+                  </div>
+               </div>
+            </div>
+            <!-- Card 5 -->
+            <div class="testimonial-card">
+               <div class="quote-icon">
+                  <i class="fa-solid fa-quote-right"></i>
+               </div>
+               <p>
+                  StockAI's AI-powered insights have significantly improved my investment decisions.
+                  It's like having a personal financial advisor.
+               </p>
+               <div class="testimonial-user">
+                  <div class="avatar avatar5">
+                     PS
+                  </div>
+                  <div>
+                     <h4>Prerna Singh</h4>
+                     <span>Retired Investor</span>
+                  </div>
+               </div>
+            </div>
+            <!-- Card 6 -->
+            <div class="testimonial-card">
+               <div class="quote-icon">
+                  <i class="fa-solid fa-quote-right"></i>
+               </div>
+               <p>
+                  StockAI's AI-powered insights have significantly improved my investment decisions.
+                  It's like having a personal financial advisor.
+               </p>
+               <div class="testimonial-user">
+                  <div class="avatar avatar6">
+                     MG
+                  </div>
+                  <div>
+                     <h4>Manish Gupta</h4>
+                     <span>Professional Trader</span>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- =========================
+         AI FUTURE ROADMAP
+         ========================= -->
+      <div class="future-section reveal">
+         <!-- HEADER -->
+         <div class="future-header">
+            <div class="hero-badge">
+               <i class="fa-solid fa-wand-magic-sparkles"></i>
+               Future of StockAI
+            </div>
+            <h2>
+               AI Features
+               <span>Coming Soon</span>
+            </h2>
+            <p>
+               Powerful next-generation investing tools designed to make
+               StockAI your personal AI investment companion.
+            </p>
+         </div>
+         <!-- TIMELINE -->
+         <div class="future-timeline">
+            <!-- CENTER LINE -->
+            <div class="future-line"></div>
+            <!-- ITEM -->
+            <div class="future-item left">
+               <div class="future-dot ai-purple">
+                  <i class="fa-solid fa-wallet"></i>
+               </div>
+               <div class="future-card featured-future">
+                  <div class="future-top">
+                     <span>Q2 2026</span>
+                     <div class="future-status live">
+                        In Progress
+                     </div>
+                  </div>
+                  <h3>
+                     AI Portfolio Tracking
+                  </h3>
+                  <p>
+                     Track portfolio growth, profit/loss,
+                     sector allocation, and diversification
+                     using intelligent AI analytics.
+                  </p>
+               </div>
+            </div>
+            <!-- ITEM -->
+            <div class="future-item right">
+               <div class="future-dot ai-green">
+                  <i class="fa-solid fa-arrow-trend-up"></i>
+               </div>
+               <div class="future-card featured-future">
+                  <div class="future-glow"></div>
+                  <div class="future-top">
+                     <span>Q2 2026</span>
+                     <div class="future-status success">
+                        AI Engine
+                     </div>
+                  </div>
+                  <h3>
+                     Bullish / Bearish AI Signals
+                  </h3>
+                  <p>
+                     Advanced AI models will generate
+                     Buy, Hold, and Sell signals based on
+                     technical indicators and market sentiment.
+                  </p>
+               </div>
+            </div>
+            <!-- ITEM -->
+            <div class="future-item left">
+               <div class="future-dot ai-blue">
+                  <i class="fa-solid fa-calculator"></i>
+               </div>
+               <div class="future-card featured-future">
+                  <div class="future-top">
+                     <span>Q3 2026</span>
+                     <div class="future-status AI-assistant">
+                        Calculator
+                     </div>
+                  </div>
+                  <h3>
+                     SIP Calculator with AI Planning
+                  </h3>
+                  <p>
+                     Plan your investments with an AI-powered SIP calculator
+                     that provides wealth projections, return estimates,
+                     and smart financial planning insights.
+                  </p>
+               </div>
+            </div>
+            <!-- ITEM -->
+            <div class="future-item right">
+               <div class="future-dot ai-orange">
+                  <i class="fa-solid fa-bell"></i>
+               </div>
+               <div class="future-card featured-future">
+                  <div class="future-top">
+                     <span>Q3 2027</span>
+                     <div class="future-status alerts">
+                        Smart Alerts
+                     </div>
+                  </div>
+                  <h3>
+                     Real-Time Market Alerts
+                  </h3>
+                  <p>
+                     Get instant notifications for
+                     breakout stocks, market crashes,
+                     earnings reports, and AI signal updates.
+                  </p>
+               </div>
+            </div>
+            <!-- ITEM -->
+            <div class="future-item left">
+               <div class="future-dot ai-pink">
+                  <i class="fa-solid fa-chart-pie"></i>
+               </div>
+               <div class="future-card featured-future">
+                  <div class="future-top">
+                     <span>Q4 2027</span>
+                     <div class="future-status analytics">
+                        Analytics
+                     </div>
+                  </div>
+                  <h3>
+                     Sector Heatmaps
+                  </h3>
+                  <p>
+                     Visualize sector performance,
+                     institutional money flow,
+                     and market momentum using AI heatmaps.
+                  </p>
+               </div>
+            </div>
+            <!-- ITEM -->
+            <div class="future-item right">
+               <div class="future-dot ai-indigo">
+                  <i class="fa-solid fa-brain"></i>
+               </div>
+               <div class="future-card featured-future">
+                  <div class="future-top">
+                     <span>Q4 2027</span>
+                     <div class="future-status machine-learning">
+                        Machine Learning
+                     </div>
+                  </div>
+                  <h3>
+                     Predictive AI Engine
+                  </h3>
+                  <p>
+                     Forecast stock movement trends using
+                     machine learning models trained
+                     on historical market data patterns.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- =========================
+         PREMIUM FAQ SECTION
+         ========================= -->
+      <div class="faq-section" id="faq">
+         <!-- HEADER -->
+         <div class="faq-header">
+            <div class="hero-badge">
+               <i class="fa-solid fa-circle-question"></i>
+               FAQ & Support
+            </div>
+            <h2>
+               Everything About
+               <span>StockAI</span>
+            </h2>
+            <p>
+               Answers to the most common questions about
+               AI investing, portfolio tracking, stock analysis,
+               and upcoming features.
+            </p>
+         </div>
+         <!-- FAQ GRID -->
+         <div class="faq-grid">
+            <!-- CARD -->
+            <div class="faq-card active">
+               <div class="faq-card-top">
+                  <div class="faq-top-left">
+                     <div class="faq-icon">
+                        <i class="fa-solid fa-rocket"></i>
+                     </div>
+                     <div class="ques">
+                        <span>
+                        Is StockAI free to use?
+                        </span>
+                     </div>
+                  </div>
+                  <button class="faq-toggle" aria-label="Toggle FAQ">
+                  <i class="fa-solid fa-plus"></i>
+                  </button>
+               </div>
+               <div class="faq-content">
+                  <p>
+                     Yes. StockAI currently provides free access
+                     to AI stock screening, market insights,
+                     watchlists, and company intelligence tools.
+                  </p>
+               </div>
+            </div>
+            <!-- CARD -->
+            <div class="faq-card">
+               <div class="faq-card-top">
+                  <div class="faq-top-left">
+                     <div class="faq-icon cyan">
+                        <i class="fa-solid fa-chart-line"></i>
+                     </div>
+                     <span>
+                     Does StockAI provide live stock data?
+                     </span>
+                  </div>
+                  <button class="faq-toggle" aria-label="Toggle FAQ">
+                  <i class="fa-solid fa-plus"></i>
+                  </button>
+               </div>
+               <div class="faq-content">
+                  <p>
+                     Real-time NSE/BSE market integration
+                     is currently under development and
+                     will be available soon.
+                  </p>
+               </div>
+            </div>
+            <!-- CARD -->
+            <div class="faq-card">
+               <div class="faq-card-top">
+                  <div class="faq-top-left">
+                     <div class="faq-icon green">
+                        <i class="fa-solid fa-wallet"></i>
+                     </div>
+                     <span>
+                     Can I track my portfolio?
+                     </span>
+                  </div>
+                  <button class="faq-toggle" aria-label="Toggle FAQ">
+                  <i class="fa-solid fa-plus"></i>
+                  </button>
+               </div>
+               <div class="faq-content">
+                  <p>
+                     Yes. AI-powered portfolio tracking,
+                     risk analysis, and smart diversification
+                     tools are coming soon.
+                  </p>
+               </div>
+            </div>
+            <!-- CARD -->
+            <div class="faq-card">
+               <div class="faq-card-top">
+                  <div class="faq-top-left">
+                     <div class="faq-icon orange">
+                        <i class="fa-solid fa-shield-halved"></i>
+                     </div>
+                     <span>
+                     Is my personal data secure?
+                     </span>
+                  </div>
+                  <button class="faq-toggle" aria-label="Toggle FAQ">
+                  <i class="fa-solid fa-plus"></i>
+                  </button>
+               </div>
+               <div class="faq-content">
+                  <p>
+                     Absolutely. StockAI follows secure
+                     authentication practices and never
+                     shares your personal information.
+                  </p>
+               </div>
+            </div>
+            <!-- CARD -->
+            <div class="faq-card">
+               <div class="faq-card-top">
+                  <div class="faq-top-left">
+                     <div class="faq-icon pink">
+                        <i class="fa-solid fa-brain"></i>
+                     </div>
+                     <span>
+                     Which technologies power StockAI?
+                     </span>
+                  </div>
+                  <button class="faq-toggle" aria-label="Toggle FAQ">
+                  <i class="fa-solid fa-plus"></i>
+                  </button>
+               </div>
+               <div class="faq-content">
+                  <p>
+                     StockAI is built using Oracle APEX,
+                     AI integrations, JavaScript,
+                     and modern responsive UI technologies.
+                  </p>
+               </div>
+            </div>
+            <!-- CARD -->
+            <div class="faq-card">
+               <div class="faq-card-top">
+                  <div class="faq-top-left">
+                     <div class="faq-icon purple">
+                        <i class="fa-solid fa-bell"></i>
+                     </div>
+                     <span>
+                     Will StockAI send smart alerts?
+                     </span>
+                  </div>
+                  <button class="faq-toggle">
+                  <i class="fa-solid fa-plus"></i>
+                  </button>
+               </div>
+               <div class="faq-content">
+                  <p>
+                     Yes. Upcoming AI smart alerts will notify
+                     users about bullish trends, breakouts,
+                     and important market events.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- CONTACT SECTION -->
+      <div class="contact-section reveal" id="contact-section">
+         <div class="contact-bg-glow"></div>
+         <div class="contact-wrapper">
+            <!-- LEFT CONTENT -->
+            <div class="contact-content">
+               <div class="hero-badge">
+                  <i class="fa-solid fa-envelope-open-text"></i>
+                  Let's Connect
+               </div>
+               <h2>
+                  Let’s Build the Future of
+                  <span>Smart Investing</span>
+               </h2>
+               <p class="contact-desc">
+                  Whether you have <strong>product feedback, partnership ideas,
+                  investment insights, or just want to say hello</strong> —
+                  we’d love to hear from you.
+               </p>
+               <div class="contact-info-grid">
+                  <a href="mailto:support.stockai26@gmail.com" class="contact-info-card" aria-label="Send us an email">
+                     <div class="contact-card-glow"></div>
+                     <div class="contact-icon emailIcon">
+                        <i class="fa-solid fa-envelope"></i>
+                     </div>
+                     <div class="contact-content">
+                        <div class="contact-label">Email Support</div>
+                        <div class="contact-value">support.stockai26@gmail.com</div>
+                        <div class="contact-desc">
+                           Reach us anytime for support & queries
+                        </div>
+                     </div>
+                  </a>
+                  <a href="#" class="contact-info-card"
+                     aria-label="Visit our official website">
+                     <div class="contact-card-glow"></div>
+                     <div class="contact-icon webIcon">
+                        <i class="fa-solid fa-globe"></i>
+                     </div>
+                     <div class="contact-content">
+                        <div class="contact-label">Official Website</div>
+                        <div class="contact-value">www.stockai.co.in</div>
+                        <div class="contact-desc">
+                           Explore AI-powered investing platform
+                        </div>
+                     </div>
+                  </a>
+                  <a href="https://www.linkedin.com/in/umang-kumar-0b82a9241/" target="_blank" class="contact-info-card"
+                     aria-label="Connect with us on LinkedIn">
+                     <div class="contact-card-glow"></div>
+                     <div class="contact-icon linkedinIcon">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                     </div>
+                     <div class="contact-content">
+                        <div class="contact-label">LinkedIn</div>
+                        <div class="contact-value">Connect Professionally</div>
+                        <div class="contact-desc">
+                           Follow updates & product journey
+                        </div>
+                     </div>
+                  </a>
+               </div>
+            </div>
+            <!-- RIGHT CARD -->
+            <div class="contact-form-card">
+               <div class="contact-card-glow"></div>
+               <div class="contact-card-header">
+                  <div>
+                     <h3>Send
+                        <span>a Message</span>
+                     </h3>
+                     <p>We usually reply within <strong>24 hours</strong>.</p>
+                  </div>
+                  <div class="message-icon">
+                     <i class="fa-solid fa-paper-plane"></i>
+                  </div>
+               </div>
+               <form class="contact-form" id="contactForm">
+                  <div class="input-row">
+                     <div class="input-group">
+                        <label>Your Name</label>
+                        <input type="text" name="user_name" placeholder="Enter your name" required>
+                     </div>
+                     <div class="input-group">
+                        <label>Email Address</label>
+                        <input type="email" name="user_email" placeholder="Enter your email" required>
+                     </div>
+                  </div>
+                  <div class="input-group">
+                     <label>Subject</label>
+                     <input type="text" name="subject" placeholder="What is this regarding?" required>
+                  </div>
+                  <div class="input-group">
+                     <label>Message</label>
+                     <textarea name="message" placeholder="Write your message here..." required></textarea>
+                  </div>
+                  <input type="hidden" name="time" id="timeField">
+                  <button class="btn-primary contact-submit-btn" aria-label="Submit Message" type="submit">
+                  <span id="btnText">Send Message</span>
+                  </button>
+               </form>
+               <div class="contact-success" id="successMessage">
+                  <i class="fa-solid fa-circle-check"></i>
+                  Message sent successfully! We will get back to you soon.
+               </div>
+               <div class="contact-error" id="errorMessage">
+                  <i class="fa-solid fa-triangle-exclamation"></i>
+                  Oops! Something went wrong. Please try again.
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- =========================
+         FINAL CTA SECTION
+         ========================= -->
+      <div class="final-cta-section">
+         <div class="final-cta-glow"></div>
+         <div class="final-cta-content">
+            <div class="hero-badge">
+               <i class="fa-solid fa-rocket"></i>
+               Start Your Investing Journey
+            </div>
+            <h2>
+               Think <span>Smart.</span> Trade <span>Smarter.</span> Grow <span>Faster.</span>
+            </h2>
+            <p>
+               Discover powerful AI-driven stock screening, portfolio analytics,
+               market intelligence, watchlists, and investment insights —
+               all in one modern platform.
+            </p>
+            <div class="cta-features">
+               <div>
+                  <i class="fa-solid fa-circle-check"></i>
+                  AI Stock Screener
+               </div>
+               <div>
+                  <i class="fa-solid fa-circle-check"></i>
+                  Portfolio Tracking
+               </div>
+               <div>
+                  <i class="fa-solid fa-circle-check"></i>
+                  Watchlists & Alerts
+               </div>
+               <div>
+                  <i class="fa-solid fa-circle-check"></i>
+                  AI Market Intelligence
+               </div>
+            </div>
+            <div class="cta-buttons">
+               <a href="#" class="btn-primary">
+               Launch StockAI
+               </a>
+               <a href="#features-section" class="btn-secondary">
+               Explore Features
+               <i class="fa-solid fa-arrow-down"></i>
+               </a>
+            </div>
+         </div>
+      </div>
+      <!-- FOOTER -->
+      <footer>
+         <div class="footer-watermark">
+            StockAI
+         </div>
+         <div class="footer-dots"></div>
+         <!-- <div class="footer-trend-line">
+            <svg viewBox="0 0 1200 200" preserveAspectRatio="none">
+            </svg>
+            </div> -->
+         <div class="footer-inner">
+            <div class="footer-top">
+               <div class="footer-brand">
+                  <a class="nav-logo" href="#hero-section" style="display:inline-flex;">
+                     <div class="stockiq-header" style="display: flex; gap: 6px; align-items: baseline;">
+                        <div style="display: flex; gap: 3px; align-items: center;">
+                           <img src="app-icon-512.png" alt="StockIQ Logo" style="height: 55px;">
+                           <div style="font-family: var(--font-heading); font-size: 30px; font-weight: bold; color: #1E2A38;">
+                              <div style="display: inline-flex; margin-bottom: -5px;">
+                                 <div class="logo-text">Stock</div>
+                                 <span style="color: #7B0DF0;">AI</span>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </a>
+                  <p><i class="logo-sub"><b>Think Smart. Trade Smarter.</b></i><br>AI-powered stock intelligence for Indian
+                     markets.
+                  </p>
+                  <div class="social-links">
+                     <a href="https://www.facebook.com/profile.php?id=100026873495841" target="_blank" class="facebook"
+                        aria-label="Visit us on Facebook"><i class="fab fa-facebook-f"></i></a>
+                     <a href="#hero-section" target="_blank" class="twitter" aria-label="Follow us on Twitter"><i
+                        class="fab fa-twitter"></i></a>
+                     <a href="https://www.linkedin.com/in/umang-kumar-0b82a9241/" target="_blank" class="linkedin"
+                        aria-label="Connect with us on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                     <a href="https://www.instagram.com/u_20_21_k?igsh=NXJ0ZXBrYWVqdGo2" target="_blank" class="instagram"><i
+                        class="fab fa-instagram"></i></a>
+                  </div>
+               </div>
+               <div class="footer-col">
+                  <h4>Product</h4>
+                  <a href="#features-section" aria-label="View Features">Features</a>
+                  <a href="#screener-section" aria-label="View AI Stock Screener">AI Stock Screener</a>
+                  <a href="#trending-section" aria-label="View Market Data">Market Data</a>
+                  <a href="#portfolio-section" aria-label="View AI Portfolio">AI Portfolio</a>
+                  <a href="#sip-section" aria-label="View SIP Calculator">SIP Calculator</a>
+               </div>
+               <div class="footer-col">
+                  <h4>Company</h4>
+                  <a href="#hero-section" aria-label="Go to Home">Home</a>
+                  <a href="#hero-section" aria-label="View Sectors">Sectors</a>
+                  <a href="#news-section" aria-label="View News">News</a>
+                  <a href="#watchlist-section" aria-label="View Watchlist">Watchlist</a>
+               </div>
+               <div class="footer-col">
+                  <h4>About</h4>
+                  <div class="footer-links">
+                     <button onclick="openModal('privacyModal')" aria-label="Open Privacy Policy">
+                     Privacy Policy
+                     </button>
+                     <button onclick="openModal('termsModal')" aria-label="Open Terms and Conditions">
+                     Terms & Conditions
+                     </button>
+                     <button onclick="openModal('disclaimerModal')" aria-label="Open Disclaimer">
+                     Disclaimer
+                     </button>
+                     <a href="#contact-section">Contact Us</a>
+                  </div>
+               </div>
+            </div>
+            <div class="footer-bottom">
+               <div class="footer-copy">
+                  © 2026 StockAI. All rights reserved.
+                  <span class="footer-status">
+                  ● Version 1.0 Live
+                  </span>
+               </div>
+               <p class="footer-disclaimer">
+                  Note: StockAI is for educational and informational purposes only. Not financial advice.
+               </p>
+            </div>
+         </div>
+      </footer>
+      <div class="legal-modal" id="privacyModal">
+         <div class="legal-box">
+            <button class="close-legal" onclick="closeModal('privacyModal')" aria-label="Close Privacy Policy">
+            <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h2>Privacy Policy</h2>
+            <p><strong>Last Updated:</strong> June 2026</p>
+            <p>
+               At StockAI, we value your privacy and are committed to protecting your personal information.
+            </p>
+            <h3>Information We Collect</h3>
+            <ul>
+               <li>Name and email address provided through contact forms.</li>
+               <li>Watchlist preferences and portfolio-related information.</li>
+               <li>Usage analytics used to improve platform performance.</li>
+            </ul>
+            <h3>How We Use Your Information</h3>
+            <ul>
+               <li>Provide AI-powered stock analysis services.</li>
+               <li>Improve user experience and platform performance.</li>
+               <li>Respond to support and contact requests.</li>
+               <li>Deliver platform updates and notifications.</li>
+            </ul>
+            <h3>Data Security</h3>
+            <p>
+               We implement reasonable security measures to protect your information. However, no internet transmission or
+               storage system can be guaranteed completely secure.
+            </p>
+            <h3>Third-Party Services</h3>
+            <p>
+               StockAI may use third-party services for analytics, hosting, and market data delivery.
+            </p>
+            <h3>Contact Us</h3>
+            <p>
+               For privacy-related questions, contact us at support@stockai.ai.
+            </p>
+         </div>
+      </div>
+      <div class="legal-modal" id="termsModal">
+         <div class="legal-box">
+            <button class="close-legal" onclick="closeModal('termsModal')">
+            <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h2>Terms & Conditions</h2>
+            <p><strong>Last Updated:</strong> June 2026</p>
+            <h3>Acceptance of Terms</h3>
+            <p>
+               By accessing and using StockAI, you agree to comply with these Terms and Conditions.
+            </p>
+            <h3>Use of the Platform</h3>
+            <ul>
+               <li>Use StockAI responsibly and lawfully.</li>
+               <li>Do not attempt unauthorized access to the platform.</li>
+               <li>Do not misuse AI-generated content or services.</li>
+               <li>Respect platform security and availability.</li>
+            </ul>
+            <h3>AI Analysis & Insights</h3>
+            <p>
+               StockAI provides AI-generated insights for informational and educational purposes only.
+            </p>
+            <h3>Intellectual Property</h3>
+            <p>
+               All website content, branding, UI designs, and platform features remain the property of StockAI.
+            </p>
+            <h3>Limitation of Liability</h3>
+            <p>
+               StockAI shall not be liable for any financial loss, damages, or investment decisions made using information
+               available on the platform.
+            </p>
+            <h3>Changes to Terms</h3>
+            <p>
+               We reserve the right to modify these Terms & Conditions at any time.
+            </p>
+         </div>
+      </div>
+      <div class="legal-modal" id="disclaimerModal">
+         <div class="legal-box">
+            <button class="close-legal" onclick="closeModal('disclaimerModal')" aria-label="Close Disclaimer">
+            <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h2>Investment Disclaimer</h2>
+            <p><strong>Last Updated:</strong> June 2026</p>
+            <p>
+               StockAI is an AI-powered stock analysis and portfolio intelligence platform.
+            </p>
+            <h3>Educational Purpose Only</h3>
+            <p>
+               The information, analysis, indicators, forecasts, stock signals, and AI-generated insights provided by StockAI
+               are for informational and educational purposes only.
+            </p>
+            <h3>Not Financial Advice</h3>
+            <p>
+               Nothing on this platform should be considered financial, investment, legal, accounting, or tax advice.
+            </p>
+            <h3>Market Risks</h3>
+            <p>
+               Investments in stocks and securities are subject to market risks. Past performance does not guarantee future
+               results.
+            </p>
+            <h3>User Responsibility</h3>
+            <p>
+               Users are solely responsible for their investment decisions and should conduct independent research before
+               investing.
+            </p>
+            <h3>No Guarantees</h3>
+            <p>
+               StockAI does not guarantee the accuracy, completeness, profitability, or success of any AI-generated
+               recommendation, signal, or analysis.
+            </p>
+            <h3>Professional Consultation</h3>
+            <p>
+               Users should consult qualified financial advisors before making investment decisions.
+            </p>
+         </div>
+      </div>
+      <script src="script.js"></script>
+   </body>
+</html>
